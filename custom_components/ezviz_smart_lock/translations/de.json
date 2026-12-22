@@ -1,0 +1,30 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "EZVIZ Smart Lock",
+                "description": "Verbinde dein EZVIZ-Türschloss mit Home Assistant.\n\nSicherheitshinweis: Mit der Fernentriegelung lässt sich die Tür direkt über Home Assistant entriegeln. Aktiviere diese Option nur, wenn du allen Administratoren von Home Assistant vertraust.",
+                "data": {
+                    "email": "E-Mail-Adresse des EZVIZ-Kontos",
+                    "password": "Passwort",
+                    "device_serial": "Seriennummer des Schlosses",
+                    "enable_remote_unlock": "Fernentriegelung aktivieren"
+                }
+            },
+            "mfa": {
+                "title": "Zwei-Faktor-Authentifizierung",
+                "description": "Gib den von EZVIZ gesendeten Bestätigungscode ein.",
+                "data": {
+                    "mfa_code": "Bestätigungscode"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Verbindung zu EZVIZ fehlgeschlagen.",
+            "invalid_auth": "Ungültiger Bestätigungscode."
+        },
+        "abort": {
+            "already_configured": "Dieses Schloss ist bereits eingerichtet."
+        }
+    }
+}
